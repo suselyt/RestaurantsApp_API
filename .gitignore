@@ -1,0 +1,26 @@
+﻿# Build artifacts
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.log
+*.pdb
+*.opendb
+
+# NuGet packages
+packages/
+
+# Rider files
+.idea/
+*.csproj.DotSettings
+*.sln.DotSettings
+
+# Resharper files
+*.DotSettings.user
+
+# Other temporary files
+*.tmp
+*.bak
